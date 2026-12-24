@@ -1,0 +1,345 @@
+.logo{              
+    height: 80px;
+    width: 150px;
+    margin-top: 10px;
+    margin-left: 130px;
+}
+.nav-item{
+    margin-left: 20px;
+}
+.nav-link{
+    color: rgb(122, 30, 30)!important;
+    font-weight: 700 !important;
+}
+.nav-link:hover{
+    color: rgb(31, 2, 2) !important;
+}
+.btn-click{
+    color: white!important;
+    background-color: rgb(122, 30, 30);
+}
+.btn-click:hover{
+    background-color: white;
+    color: rgb(122, 30, 30) !important;
+    border: 3px solid  rgb(122, 30, 30);
+}
+.text{
+    color: rgb(72, 17, 17);
+    font-weight: 800;
+    margin-top: 150px;
+    margin-left: 120px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.paragraph{
+    margin-left: 120px;
+    margin-top: 50px;
+    font-weight: 600;
+    color: gray;
+}
+.btn-order{
+    margin-left: 120px;
+    background-color: brown;
+    color: white;
+    border-radius: 0px;
+}
+.btn-order:hover{
+    border: 3px solid  rgb(122, 30, 30);
+    background-color: white;
+    color: rgb(122, 30, 30) !important;
+}
+.btn-place{
+    box-shadow: 2px 2px 2px gray;
+    border-radius: 0px;
+}
+.btn-place:hover{
+    border: 3px solid rgb(122, 30, 30);
+    color:rgb(122, 30, 30);
+}
+.session2{
+    background-color: rgb(130, 45, 45);
+}
+.myline{
+    border: 0;
+    border-radius: 5px;
+    height: 5px;
+    background-color: rgb(130, 45, 45);
+    opacity: 1;
+    width:250px;
+}
+.image{
+    border: none;
+    border-radius: 8px;
+}
+.heading{
+    margin-top: 190px;
+}
+.paragraph1{
+    margin-top: 50px;
+    font-weight: 600;
+    color: gray;
+    
+}
+.btn-learn{
+    background-color: brown;
+    color: white;
+    border-radius: 0px;
+}
+.btn-learn:hover{
+    border: 3px solid  rgb(122, 30, 30);
+    background-color: white;
+    color: rgb(122, 30, 30) !important;
+}
+.my-image{
+    margin-top: 100px;
+}
+.paragraph2{
+   
+    font-weight: 600;
+    color: gray;
+}
+.fa-check{
+    color: brown;
+}
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+.food-section {
+    width: 100%;
+    height: 380px;
+
+    background-image: url("../img/food.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.food-content {
+    max-width: 850px;
+    padding: 20px;
+}
+
+.food-content h1 {
+    color: #b52d3d;
+    font-size: 30px;
+    line-height: 1.35;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.food-content p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+ .read-btn {
+    display: inline-block;
+    padding: 11px 28px;
+    border: 2px solid #b52d3d;
+    color: #b52d3d;
+    background: transparent;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.read-btn:hover {
+    background-color: #b52d3d;
+    color: white;
+}
+.text2{
+    margin-top: 60px;
+}        
+.paragraph3{
+    color: gray;
+    font-weight: 500;
+}
+.megha-img{
+    margin-left: 30px;
+    margin-top: 50px;
+}
+.navya{
+    border: none;
+    border-radius: 10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.9s;
+}
+.navya:hover{
+    transform:translateY(-10px);
+}
+.btn-order1{
+    background-color: brown;
+    color: white;
+    border-radius: 0px;
+}
+.btn-order1:hover{
+    border: 3px solid  rgb(122, 30, 30);
+    background-color: white;
+    color: rgb(122, 30, 30) !important;
+}
+.old-price{
+    color: gray;
+    text-decoration: line-through;
+}
+.testimonial-section {
+    background-color: #b7354b;
+    padding: 80px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.testimonial-section h2 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 70px;
+}
+
+.testimonial-card {
+    background: white;
+    width: 70%;
+    min-height: 400px;
+    margin: auto;
+    border-radius: 20px;
+    padding: 60px 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.testimonial-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 25px;
+}
+
+.testimonial-card p {
+    color: #555;
+    font-size: 20px;
+    line-height: 1.7;
+    max-width: 750px;
+}
+
+.testimonial-card h5 {
+    color: #a83248;
+    font-size: 18px;
+    margin-top: 25px;
+}
+
+/* Arrows */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 8%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #a83248;
+    border-radius: 50%;
+    padding: 25px;
+    background-size: 50%;
+}
+.parallax {
+    height: 300px;
+    background-image: url("../img/bg-3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parallax-content {
+    color: white;
+    text-align: center;
+}
+
+.parallax-content h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+.btn-learn-more{
+    background-color: brown;
+    color: white;
+    border-radius: 0px;
+}
+.btn-learn-more:hover{
+    border: 3px solid  white;
+    background-color: transparent;
+
+    color: white !important;
+}
+.form-search{
+    width: 350px;
+    margin-left: 570px;
+    border: 3px solid gray;
+    border-radius: 7px;
+}
+.form-search:hover{
+    border: 3px solid brown;
+    border-radius: 7px;
+}
+.btn-sub{
+    background-color: brown;
+    color: white;
+    border-radius: 5p7px;
+    margin-left: 700px;
+    margin-top: 10px;
+}
+.btn-sub:hover{
+    border: 3px solid  rgb(122, 30, 30);
+    background-color: white;
+    color: rgb(122, 30, 30) !important;
+}
+.footer {
+    margin-top: 60px;
+    background-color: #b7354a;
+    text-align: center;
+    padding: 55px 20px 45px;
+    color: white;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+    margin-bottom: 35px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 65px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 28px;
+    text-decoration: none;
+}
+
+.footer p {
+    font-size: 20px;
+    margin: 0;
+}
+
